@@ -1,0 +1,141 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+}
+
+.calculator {
+  width: 100%;
+  max-width: 370px;
+  padding: 25px;
+  border-radius: 25px;
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.top h1 {
+  color: #172554;
+  font-size: 25px;
+}
+
+.top p {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.icon {
+  background: #dbeafe;
+  color: #2563eb;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.screen {
+  background: #eff6ff;
+  border-radius: 16px;
+  padding: 20px 15px;
+  min-height: 110px;
+  margin-bottom: 20px;
+  text-align: right;
+  overflow: hidden;
+}
+
+.expression {
+  min-height: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.display {
+  color: #172554;
+  font-size: 36px;
+  font-weight: 700;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  height: 60px;
+  border: none;
+  border-radius: 14px;
+  background: #f1f5f9;
+  color: #172554;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #dbeafe;
+  transform: translateY(-2px);
+}
+
+.special {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.operator {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.equal {
+  background: #2563eb;
+  color: white;
+}
+
+.equal:hover {
+  background: #1d4ed8;
+}
+
+.footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-top: 22px;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    padding: 18px;
+  }
+
+  button {
+    height: 55px;
+  }
+}
