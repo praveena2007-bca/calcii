@@ -15,7 +15,7 @@ body {
   justify-content: center;
   align-items: center;
   padding: 20px;
-  background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+  background: linear-gradient(135deg, #2e1065, #6b21a8, #a855f7);
 }
 
 .calculator {
@@ -35,19 +35,19 @@ body {
 }
 
 .top h1 {
-  color: #172554;
+  color: #3b0764;
   font-size: 25px;
 }
 
 .top p {
-  color: #64748b;
+  color: #7e6695;
   font-size: 12px;
   margin-top: 5px;
 }
 
 .icon {
-  background: #dbeafe;
-  color: #2563eb;
+  background: #f3e8ff;
+  color: #9333ea;
   width: 42px;
   height: 42px;
   border-radius: 12px;
@@ -57,7 +57,7 @@ body {
 }
 
 .screen {
-  background: #eff6ff;
+  background: #faf5ff;
   border-radius: 16px;
   padding: 20px 15px;
   min-height: 110px;
@@ -68,12 +68,12 @@ body {
 
 .expression {
   min-height: 20px;
-  color: #64748b;
+  color: #8b5cf6;
   font-size: 14px;
 }
 
 .display {
-  color: #172554;
+  color: #3b0764;
   font-size: 36px;
   font-weight: 700;
   overflow-x: auto;
@@ -90,8 +90,8 @@ button {
   height: 60px;
   border: none;
   border-radius: 14px;
-  background: #f1f5f9;
-  color: #172554;
+  background: #f5f3ff;
+  color: #3b0764;
   font-size: 20px;
   font-weight: 600;
   cursor: pointer;
@@ -99,32 +99,32 @@ button {
 }
 
 button:hover {
-  background: #dbeafe;
+  background: #e9d5ff;
   transform: translateY(-2px);
 }
 
 .special {
-  background: #dbeafe;
-  color: #1d4ed8;
+  background: #f3e8ff;
+  color: #9333ea;
 }
 
 .operator {
-  background: #eff6ff;
-  color: #2563eb;
+  background: #ede9fe;
+  color: #7c3aed;
 }
 
 .equal {
-  background: #2563eb;
+  background: #9333ea;
   color: white;
 }
 
 .equal:hover {
-  background: #1d4ed8;
+  background: #7e22ce;
 }
 
 .footer {
   text-align: center;
-  color: #94a3b8;
+  color: #a78bba;
   font-size: 9px;
   letter-spacing: 1.5px;
   margin-top: 22px;
